@@ -1,0 +1,5 @@
+add_executable(test_traits test_traits.cpp); target_link_libraries(test_traits PRIVATE meta_audit); add_test(NAME traits COMMAND test_traits)
+add_executable(test_type_list test_type_list.cpp); target_link_libraries(test_type_list PRIVATE meta_audit); add_test(NAME type_list COMMAND test_type_list)
+add_executable(test_rules test_rules.cpp); target_link_libraries(test_rules PRIVATE meta_audit); add_test(NAME rules COMMAND test_rules)
+add_executable(test_layout test_layout.cpp); target_link_libraries(test_layout PRIVATE meta_audit); add_test(NAME layout COMMAND test_layout)
+add_executable(test_functions test_functions.cpp); target_link_libraries(test_functions PRIVATE meta_audit); add_test(NAME functions COMMAND test_functions)

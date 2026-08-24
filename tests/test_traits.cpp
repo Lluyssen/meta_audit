@@ -1,0 +1,2 @@
+#include <meta_audit/meta_audit.hpp>
+struct X{int a;}; int main(){static_assert(meta_audit::is_standard_layout_v<X>); static_assert(meta_audit::is_trivially_copyable_v<X>); static_assert(meta_audit::is_trivially_destructible_v<X>); static_assert(meta_audit::is_default_initializable_v<X>); static_assert(meta_audit::is_nothrow_move_constructible_v<X>); static_assert(meta_audit::is_binary_copyable_v<X>); return 0;}
